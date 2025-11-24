@@ -10,7 +10,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-unified-commerce-api/pkg/logger"
 	"go.uber.org/zap"
 )
 
